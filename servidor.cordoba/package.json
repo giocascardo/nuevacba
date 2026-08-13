@@ -1,0 +1,17 @@
+{
+  "name": "servidor-cordoba",
+  "version": "1.0.0",
+  "description": "Simulación continua de la civilización de Nueva Córdoba",
+  "main": "servidor_cordoba.js",
+  "scripts": {
+    "start": "node servidor_cordoba.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
